@@ -1,0 +1,14 @@
+IDActe;Libelle;PrixDeBase;Categorie
+1;Consultation Générale;250.0;Consultation
+2;Radiographie Dentaire;500.0;Imagerie
+3;Blanchiment Dentaire;800.0;Esthétique
+4;Extraction Dentaire;400.0;Chirurgie
+5;Nettoyage Dentaire;300.0;Prévention
+6;Détartrage;200.0;Prévention
+7;Prothèse Complète;2500.0;Prothèses Dentaires
+8;Traitement Orthodontique;3000.0;Orthodontie
+9;Pose d'Implants;5000.0;Implantologie
+10;Chirurgie Gingivale;1200.0;Chirurgie
+11;Soins des Gencives;400.0;Soins des Tissus Mous
+12;Traitement des Caries;300.0;Soins des Caries
+13;Consultation Spécialisée;600.0;Diagnostic

@@ -1,0 +1,7 @@
+ID-NOM-PRENOM-USERNAME-PASSWORD-ROLES
+201-John-Doe-johndoe-pass123-DENTISTE
+202-Jane-Smith-janesmith-pass456-SECRETAIRE
+203-Bernard-Marie-mbernard-password789-SECRETAIRE
+204-Martin-Paul-pmartin-password321-DENTISTE
+205-Ibrahimi-Aya-AyaIb-pass123-DENTISTE
+206-Alaoui-Imane-ImaneA-pass123-SECRETAIRE

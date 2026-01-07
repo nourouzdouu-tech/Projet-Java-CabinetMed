@@ -1,0 +1,9 @@
+IDIntervention;NoteMedecin;ActeID;ConsultationID;Dent;PrixPatient
+1;Extraction réussie;4;1;12;400.0
+2;Radiographie claire;2;2;18;500.0
+3;Blanchiment réussi;3;3;0;800.0
+4;Consultation de routine;1;4;0;250.0
+5;Traitement de carie;4;5;16;450.022;Consultation ;4;2;13;300
+23;Reussi;2;1;12;300
+43;Reussi;Consultation;22;12;300
+5;Done;14;12;13;1000

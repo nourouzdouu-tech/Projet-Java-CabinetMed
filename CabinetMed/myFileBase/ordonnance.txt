@@ -1,0 +1,11 @@
+ID;DateEmission;Patient;Prescriptions
+1;2024-12-15;Rim Lem;[Paracetamol 500mg,Aspirin 100mg]
+2;2024-12-16;Aaron Piper;[Ibuprofen 200mg,Vitamin C 500mg]
+3;2024-12-17;Michael Brown;[Amoxicillin 250mg,Paracetamol 500mg, Zinc 50mg]
+4;2024-12-18;Emma Wilson;[Cough Syrup 100ml,Vitamin D 400IU]
+5;2024-12-19;Oliver Davis;[Metformin 500mg,Insulin 20IU]2
+23;2025-02-12;Rim Lem;[Paracetamol, Amoxicilin]
+12;2024-04-05;Faty;[Ibuprofen]
+21;2025-09-04;Faty;[Ibufron]
+112;2025-09-03;imane;[ibuprofen]
+100;2024-09-26;Aya ;[frrrrr]

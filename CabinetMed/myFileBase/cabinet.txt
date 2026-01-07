@@ -1,0 +1,4 @@
+id-nom-adresse-utilisateurList
+1-Cabinet Central-123 Rue Principale-"201;202"
+2-Cabinet Sud-45 Boulevard Sud-"204;203"
+

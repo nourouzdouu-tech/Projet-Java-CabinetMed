@@ -1,0 +1,16 @@
+ID,Patient,Date,Reste,Recu,Acte,Praticien,Status
+1,101,2023-05-15,500.00,300.00,Extraction d'une dent,Dr. El Houssaine,En cours
+2,102,2023-06-20,200.00,150.00,Soins de canal,Dr. Ben Ali,Terminé
+3,103,2023-07-10,1000.00,500.00,Implant dentaire,Dr. Khouja,En cours
+4,101,2023-08-25,700.00,700.00,Blanchiment dentaire,Dr. Samir,Terminé
+5,100,2023-09-12,300.00,150.00,Nettoyage dentaire,Dr. Karim,En cours
+6,104,2023-09-20,800.00,500.00,Appareil dentaire,Dr. Lamya,En cours
+7,105,2023-10-05,400.00,200.00,Extraction des dents de sagesse,Dr. Othman,En cours
+8,106,2023-11-01,600.00,400.00,Soins des gencives,Dr. Sara,Terminé
+9,102,2024-06-23,200,1200,Extraction,Dr. John,en cours
+33,104,2025-06-07,300,100,Sois Canal,Dr. Samir,en cours
+123,102,2025-04-05,300,100,Soin canal,dr. Omar,en cours
+10,10,2024-05-10,100,200,SOIN,IMANE,en cours
+26666,RIYAD,2025-01-01,300.00,100.00,DEEEEEEE,EEEEEEE,en cours
+11,202,2024-04-20,200,200,Soin,Dr.Imane,en cours
+12,AYA,2024-09-26,200,1000,SOIN,Dr.Imane,en cours

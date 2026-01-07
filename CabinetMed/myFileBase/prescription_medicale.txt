@@ -1,0 +1,10 @@
+ID;Medicament;OrdonnanceID;Posologie
+1;Paracetamol 500mg;1;1 cpm /6 h
+2;Ibuprofen 200mg;1;1 cpm / 8 h ap repas
+3;Amoxicillin 250mg;2;1cap/8 h/7 jours
+4;Cough Syrup 100ml;3;2 cuil 3xJ
+5;Insulin 20IU;4;Injection sous-cutanée 1xJ
+22;Febrex;23;2 cpm / 8h
+222;Febrex;21;3 sachet par jour
+123;Febrex;112;3 sachets par jour
+1234;Doliprane;2;1cp/j

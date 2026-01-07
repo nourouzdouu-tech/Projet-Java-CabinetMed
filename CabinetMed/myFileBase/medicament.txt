@@ -1,0 +1,4 @@
+id,nom,description
+1,Paracétamol,Antalgique courant
+2,Amoxicilline,Antibiotique
+3,Ibuprofène,Anti-inflammatoire
